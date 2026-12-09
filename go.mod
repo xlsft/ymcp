@@ -4,24 +4,24 @@ go 1.26.10
 
 require (
 	git.sr.ht/~jackmordaunt/go-toast v1.1.2
-	github.com/charmbracelet/bubbles v1.0.0
-	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/huh v1.0.0
+	github.com/charmbracelet/bubbles v1.0.1
+	github.com/charmbracelet/bubbletea v1.3.11
+	github.com/charmbracelet/huh v1.0.1
 	github.com/charmbracelet/huh/spinner v0.0.0-20260223110133-9dc45e34a40b
-	github.com/charmbracelet/lipgloss v1.1.0
-	github.com/charmbracelet/x/ansi v0.11.9
-	github.com/coder/acp-go-sdk v0.13.5
+	github.com/charmbracelet/lipgloss v1.1.1
+	github.com/charmbracelet/x/ansi v0.12.0
+	github.com/coder/acp-go-sdk v0.20.0
 	github.com/ebitengine/purego v0.11.3
 	github.com/esiqveland/notify v0.14.0
 	github.com/godbus/dbus/v5 v5.2.4
 	github.com/google/jsonschema-go v0.4.3
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/ncruces/zenity v0.10.15
 	github.com/tailscale/hujson v0.0.0-20260727124030-b80ff77dac4f
 	github.com/zalando/go-keyring v0.2.8
 	golang.org/x/sys v0.50.0
-	golang.org/x/term v0.47.0
-	modernc.org/sqlite v1.62.0
+	golang.org/x/term v0.48.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
