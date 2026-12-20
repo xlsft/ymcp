@@ -13,6 +13,8 @@
   <a href="https://scorecard.dev/viewer/?uri=github.com/xlsft/ymcp"><img src="https://api.scorecard.dev/projects/github.com/xlsft/ymcp/badge" alt="OpenSSF Scorecard"></a>
 [![M8ven Score](https://m8ven.ai/badge/mcp/xlsft-ymcp-fbkn16?v=2e1db4e584becf064c6d5bf20227fcc6)](https://m8ven.ai/mcp/xlsft-ymcp-fbkn16?s=readme)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xlsft-ymcp-caeadca7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xlsft-ymcp-caeadca7)
+
 </div>
 
 **ymcp** is a local toolchain for project work in [YouTrack](https://www.jetbrains.com/youtrack/), including
